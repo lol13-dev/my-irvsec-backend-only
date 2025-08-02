@@ -1,0 +1,809 @@
+body {
+    font-family: DM Sans;
+    opacity: 0; /* Awalnya sembunyikan seluruh body */
+    transform: translateY(20px); /* Geser sedikit ke bawah awalnya */
+    animation: fadeInSlideUp 1s ease-out 0.5s forwards; /* Animasi diterapkan ke body */
+}
+
+@keyframes fadeInSlideUp {
+    0% {
+        opacity: 0; /* Mulai dari transparan */
+        transform: translateY(20px); /* Mulai dari 20px di bawah posisi akhir */
+    }
+    100% {
+        opacity: 1; /* Menjadi terlihat penuh */
+        transform: translateY(0); /* Bergeser ke posisi normalnya */
+    }
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+}
+.navbar-brand {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+.navbar-nav {
+    margin-left: auto;
+    margin-right: 5px;
+    padding: auto;
+}
+
+footer {
+    background-color: aqua;
+    height: 500px;
+}
+
+.about-descriptions-content {
+    margin-top: 70px;
+}
+
+.copyrights {
+    margin-top: 80px;
+}
+
+.social-medias a {
+    color: #ccc;
+    font-size: 1.8em; /* Ukuran default ikon */
+    margin: 0 15px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+/* CONTENT KID-1 */
+.kid-1 {
+    background-image: url(../../assets/medium-shot-girl-holding-smartphone.jpg);
+    background-size: cover;
+    height: 650px;
+}
+
+.content-part-1 {
+    margin-top: 280px;
+}
+
+.content-part-1 p {
+    color: white;
+    width: 450px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.content-part-1 h1 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* CONTENT KID-SAD-2 */
+.kid-sad-2 {
+    background-image: url(../../assets/happy-children-enjoying-their-gym-class-2.jpg);
+    background-size: cover;
+    height: 650px;
+}
+
+.content-part-2 {
+    margin-top: 250px;
+}
+
+.content-part-2 h1 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.content-part-2 p {
+    color: white;
+    margin-left: 670px;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* CONTENT KIDS-HAPPY-3 */
+.kids-happy-3 {
+    background-image: url(../../assets/kids-happy.jpg);
+    background-size: cover;
+    height: 650px;
+}
+
+.content-part-3-l {
+    margin-top: 270px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.content-part-3-r {
+    color: white;
+    margin-top: 90px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.quick-menus {
+    margin-top: -350px;
+    margin-right: 150px;
+    text-align: end;
+}
+
+/* END OF INDEX HTMLS */
+
+.kids-2 {
+    background-image: url(../../assets/young-girl-using-phone-studio.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kids-2-descriptions {
+    color: black;
+    margin-top: 300px;
+}
+
+.cognitive-sections {
+    background-image: url(../../assets/arrangement-optimism-element-with-copy-space.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.list-part-1 {
+    color:white;
+    font-size: 20px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.cognitive-sections h5 {
+    color: white;
+    margin-top: 220px;
+    font-size: 28px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.kids-3 {
+    background-image: url(../../assets/side-view-kids-with-smartphones.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kids-3 h5 {
+    font-size: 28px;
+    margin-top: 215px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.kids-3 li{
+    font-size: 20px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.kids-sleeping {
+    background-image: url(../../assets/child-with-social-media-addiction.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kids-sleeping h5 {
+    color:white;
+    font-size: 29px;
+    margin-top: 210px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.list-part-2 {
+    color: white;
+    font-size: 20px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.medicines {
+    background-image: url(../../assets/medication-dark-environment.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.medicines h5 {
+    font-size: 29px;
+    color: white;
+    margin-top: 290px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.medicines li {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-size: 18px;
+}
+
+.cta-for-screen-times {
+    background-image: url(../../assets/cute-family-playing-autumn-field.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.cta-for-screen-times h1{
+    align-items: center;
+    text-align: center;
+    padding-top: 280px;
+    color: white;
+    text-shadow: 2px 2px 7px black;
+}
+
+.cta-buttons-part-2{
+    border-radius: 15px;
+    align-items: center;
+    text-align: center;
+}
+
+.cta-buttons-part-2 .btn{
+    border-color: white;
+    color: white;
+    text-shadow: 2px 2px 9px black;
+    border-radius: 15px;
+}
+
+/* END OF THE IMPACT HTMLS */
+
+.real-stories {
+    background-image: url(../../assets/close-up-kids-with-devices.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.real-stories h1 {
+    color: white;
+    text-shadow: 2px 2px 5px black ;
+    margin-top: 300px;
+}
+
+.real-stories h3 {
+    color: white;
+    text-shadow: 2px 2px 5px black ;
+}
+
+.japan-kid {
+    background-image: url(../../assets/kaito-nakamura-japan.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.japan-kid p{
+    padding-left: 690px;
+}
+
+.japan-kid h2{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 225px;
+}
+
+.japan-kid h5 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.japan-kid p {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.japan-kid .hashtags {
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+    font-weight: 250;
+}
+
+.brazilian-man {
+    background-image: url(../../assets/brazilian-man.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.brazilian-man h2{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 225px;
+}
+
+.brazilian-man h5 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.brazilian-man p {
+    padding-right: 705px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.brazilian-man .hashtags {
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+    font-weight: 250;
+}
+
+.american-girl {
+    background-image: url(../../assets/american-girl.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.american-girl h2{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 225px;
+}
+
+.american-girl h5 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.american-girl p {
+    padding-left: 705px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.american-girl .hashtags {
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+    font-weight: 250;
+}
+
+.indonesian-boy {
+    background-image: url(../../assets/indonesian-boy.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.indonesian-boy h2{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 225px;
+}
+
+.indonesian-boy h5 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.indonesian-boy p {
+    padding-right: 705px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.indonesian-boy .hashtags {
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+    font-weight: 250;
+}
+
+.english-girl {
+    background-image: url(../../assets/english-girl.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.english-girl h2{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 225px;
+}
+
+.english-girl h5 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.english-girl p {
+    padding-left: 705px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.english-girl .hashtags {
+    margin-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    font-style: italic;
+    font-weight: 250;
+}
+
+/* END OF REAL STORIES HTMLS */
+
+.parental-guide{
+    background-image: url(../../assets/family-spending-time-together-outdoors.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.parental-guide h1{
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-top: 285px;
+}
+
+.parental-guide h3 {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.guide-1 {
+    background-image: url(../../assets/a-kid-sad.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-1 h5 {
+    margin-top: 240px;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+
+.list-guide-part-1 {
+    color: white;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px black;
+}
+
+.guide-2 {
+    background-image: url(../../assets/therapy.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-2 h5 {
+    font-size: 25px;
+    margin-top: 275px;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+
+.guide-2 li {
+    font-size: 18px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.guide-3 {
+    background-image: url(../../assets/kids-playing-baseball.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-3 h5 {
+    font-size: 30px;
+    margin-top: 240px;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+
+.list-guide-part-3 {
+    color: white;
+    font-size: 20px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.guide-4 {
+    background-image: url(../../assets/side-view-kids-home.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-4 h5 {
+    font-size: 25px;
+    margin-top: 265px;
+    color: white;
+    text-shadow: 2px 2px 7px black;
+}
+
+.list-guide-part-4 {
+    font-size: 20px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
+
+.guide-5 {
+    background-image: url(../../assets/close-up-family-discussing-with-therapist.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-5 h5 {
+    font-size: 23px;
+    margin-top: 265px;
+    color: white;
+    text-shadow: 2px 2px 7px black;
+}
+
+.list-guide-part-5 {
+    font-size: 25px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
+
+.guide-6 {
+    background-image: url(../../assets/mother-girl-playing-game-medium-shot.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.guide-6 h5 {
+    font-size: 30px;
+    margin-top: 265px;
+    color: white;
+    text-shadow: 2px 2px 7px black;
+}
+
+.list-guide-part-6 {
+    font-size: 20px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
+
+/* END OF PARENTAL GUIDE SECTION */
+
+.taken-action {
+    background-image: url(../../assets/little-boy-watching-films-laptop.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.taken-action h1 {
+    margin-top: 280px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.taken-action h3 {
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.kid-no-phones {
+    background-image: url(../../assets/no-phone.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kid-no-phones h4 {
+    margin-top: 235px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.kid-no-phones-titles {
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.kid-no-phones-buttons .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.smilin-kids {
+    background-image: url(../../assets/smiling-kids.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.smilin-kids h4 {
+    margin-top: 255px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.smilin-kids-titles {
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.smilin-kids-buttons .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.parents {
+    background-image: url(../../assets/parents-jpg.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.parents h4 {
+    margin-top: 235px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.parents-titles{
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.parents-buttons .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.kid-with-teacher {
+    background-image: url(../../assets/kid-with-teacher.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kid-with-teacher h4 {
+    margin-top: 240px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.kid-with-teacher p {
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.kid-with-teacher .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.no-smartphone-box {
+    background-image: url(../../assets/no-smartphone-box.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.no-smartphone-box h4 {
+    margin-top: 250px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.no-smartphone-box-titles {
+    color: white;
+    text-shadow: 2px 2px 3px black;
+} 
+
+.no-smartphone-box-buttons .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.kids-are-playing-together {
+    background-image: url(../../assets/kid-play-toghether.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.kids-are-playing-together h4 {
+    color: white;
+    margin-top: 230px;
+    text-shadow: 2px 2px 3px black;
+}
+
+.kids-are-playing-together-titles p{
+    width: 450px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.kids-are-playing-together-buttons .btn {
+    border-radius: 30px;
+    box-shadow: 1px 1px 2px black;
+}
+
+/* END OF TAKE ACTION PART */
+
+.contact-resources-section-part-1 {
+    background-image: url(../../assets/contact-resources-1.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.contact-resources-section-part-1 h1 {
+    font-size: 45px;
+    margin-top: 260px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.contact-resources-section-part-1 h5 {
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.contact-resources-section-part-2 {
+    background-image: url(../../assets/contact-resources-2.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.first-and-last-name {
+    margin-top: 200px;
+}
+
+.form-button .btn {
+    box-shadow: 1px 1px 2px black;
+    color: white;
+    border-radius: 30px;
+    width: 100%;
+}
+
+.call-supports {
+    margin-left: 300px;
+    margin-top: 250px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+    line-height: 1.1;
+}
+
+.contact-resources-section-part-3 {
+    background-image: url(../../assets/contact-resources-4.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.contact-resources-descriptions {
+    margin-top: 280px;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+}
+
+.contact-resources-lists {
+    margin-top: 150px;
+    margin-left: 120px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.contact-resources-lists a{
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.final-contact-resources-section {
+    background-image: url(../../assets/contact-resources-3.png);
+    background-size: cover;
+    height: 650px;
+}
+
+.final-contact-resources-section h2 {
+    text-align: center;
+    align-items: center;
+    margin-top: 295px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* END OF CONTACT RESOURCES SECTION */
+
+.support-sent {
+    background-image: url(../../assets/smiley-little-boy-isolated-pink.jpg);
+    background-size: cover;
+    height: 890px;
+}
+
+.description-sent {
+    margin-top: 350px;
+    text-shadow: 2px 2px 4px black;
+    color: white;
+}
+
+.description-sent-button .btn {
+    width: 55%;
+    border-radius: 35px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.bg-irvsec {
+    background-image: url(../../assets/powered-by-irvsec-backgrounds.jpg);
+    background-size: cover;
+    height: 1500px;
+}

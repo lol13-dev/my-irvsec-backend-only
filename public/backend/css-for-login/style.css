@@ -1,0 +1,45 @@
+.bg-irvsec {
+    font-family: DM Sans;
+    background-image: url(../../backend/css-for-login/picture/powered-by-irvsec-backgrounds.jpg);
+    background-size: cover;
+    height: 1000px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInSlideUp 1s ease-out 0.5s forwards;
+
+}
+
+@keyframes fadeInSlideUp {
+    0% {
+        opacity: 0; /* Mulai dari transparan */
+        transform: translateY(20px); /* Mulai dari 20px di bawah posisi akhir */
+    }
+    100% {
+        opacity: 1; /* Menjadi terlihat penuh */
+        transform: translateY(0); /* Bergeser ke posisi normalnya */
+    }
+}
+
+.bg-irvsec h1 {
+    margin-top: 250px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+} 
+
+.bg-irvsec h1 strong {
+    color: #0066CC;
+}
+
+.bg-irvsec .login-cards {
+    display: flex;
+    justify-content: center; /* Untuk menengahkan card secara horizontal di dalam login-cards */
+    align-items: center; /* Untuk menengahkan card secara vertikal di dalam login-cards */
+    min-height: 300px; /* Contoh tinggi agar ada ruang untuk perataan vertikal */
+    padding: 20px;
+}
+
+.warning-descriptions {
+    text-align: center;
+    color: red;
+    text-shadow: 2px 2px 4px black;
+}
